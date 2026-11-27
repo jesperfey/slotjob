@@ -1,0 +1,17 @@
+# Öffentliches Repo: Interview-Rohdaten bleiben lokal (Zusage an die interviewte Person)
+interview-transkript.md
+*transkript*
+private/
+
+# Kursunterlagen nicht veröffentlichen
+*.pdf
+
+# Claude Code, lokale Einstellungen
+.claude/settings.local.json
+
+# Node / Vite
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
