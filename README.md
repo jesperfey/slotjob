@@ -1,5 +1,7 @@
 # Slotjob · HackWG 2026
 
+> **Veraltet.** Weiter geht es im Team-Repo [filasolana/slotjob](https://github.com/filasolana/slotjob).
+
 > Schichtbörse für Studierende: bewerben pro Slot statt auf eine feste Stelle.
 > **„Arbeite, wann dein Studium Zeit lässt.“**
 

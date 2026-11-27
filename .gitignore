@@ -15,3 +15,6 @@ dist/
 .env
 .env.*
 .DS_Store
+
+# Team-Repo liegt als eigener Clone hier
+slotjob/
